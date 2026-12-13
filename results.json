@@ -1,0 +1,290 @@
+{
+ "split": [
+  {
+   "index": "Train",
+   "toplam": 453.0,
+   "kaldı (0)": 70.0,
+   "geçti (1)": 383.0,
+   "kaldı %": 15.5
+  },
+  {
+   "index": "Validation",
+   "toplam": 98.0,
+   "kaldı (0)": 15.0,
+   "geçti (1)": 83.0,
+   "kaldı %": 15.3
+  },
+  {
+   "index": "Test",
+   "toplam": 98.0,
+   "kaldı (0)": 15.0,
+   "geçti (1)": 83.0,
+   "kaldı %": 15.3
+  }
+ ],
+ "baseline": [
+  {
+   "index": "Logistic Regression",
+   "Val Accuracy": 0.786,
+   "Val Macro F1": 0.575,
+   "Val Recall (kaldı)": 0.267
+  },
+  {
+   "index": "SVM (RBF)",
+   "Val Accuracy": 0.867,
+   "Val Macro F1": 0.653,
+   "Val Recall (kaldı)": 0.267
+  },
+  {
+   "index": "Random Forest",
+   "Val Accuracy": 0.796,
+   "Val Macro F1": 0.525,
+   "Val Recall (kaldı)": 0.133
+  }
+ ],
+ "tune": [
+  {
+   "Model": "Logistic Regression",
+   "Ayar": "C=0.1, class_weight=None",
+   "Val Macro F1": 0.564,
+   "Val Accuracy": 0.806
+  },
+  {
+   "Model": "Logistic Regression",
+   "Ayar": "C=1, class_weight=None",
+   "Val Macro F1": 0.575,
+   "Val Accuracy": 0.786
+  },
+  {
+   "Model": "Logistic Regression",
+   "Ayar": "C=10, class_weight=None",
+   "Val Macro F1": 0.598,
+   "Val Accuracy": 0.786
+  },
+  {
+   "Model": "Logistic Regression",
+   "Ayar": "C=0.1, class_weight=balanced",
+   "Val Macro F1": 0.676,
+   "Val Accuracy": 0.786
+  },
+  {
+   "Model": "Logistic Regression",
+   "Ayar": "C=1, class_weight=balanced",
+   "Val Macro F1": 0.676,
+   "Val Accuracy": 0.786
+  },
+  {
+   "Model": "Logistic Regression",
+   "Ayar": "C=10, class_weight=balanced",
+   "Val Macro F1": 0.676,
+   "Val Accuracy": 0.786
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Ayar": "C=0.1, class_weight=None",
+   "Val Macro F1": 0.459,
+   "Val Accuracy": 0.847
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Ayar": "C=1, class_weight=None",
+   "Val Macro F1": 0.653,
+   "Val Accuracy": 0.867
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Ayar": "C=10, class_weight=None",
+   "Val Macro F1": 0.656,
+   "Val Accuracy": 0.827
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Ayar": "C=0.1, class_weight=balanced",
+   "Val Macro F1": 0.668,
+   "Val Accuracy": 0.765
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Ayar": "C=1, class_weight=balanced",
+   "Val Macro F1": 0.674,
+   "Val Accuracy": 0.796
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Ayar": "C=10, class_weight=balanced",
+   "Val Macro F1": 0.656,
+   "Val Accuracy": 0.827
+  },
+  {
+   "Model": "Random Forest",
+   "Ayar": "max_depth=5, class_weight=None",
+   "Val Macro F1": 0.547,
+   "Val Accuracy": 0.827
+  },
+  {
+   "Model": "Random Forest",
+   "Ayar": "max_depth=10, class_weight=None",
+   "Val Macro F1": 0.61,
+   "Val Accuracy": 0.827
+  },
+  {
+   "Model": "Random Forest",
+   "Ayar": "max_depth=None, class_weight=None",
+   "Val Macro F1": 0.525,
+   "Val Accuracy": 0.796
+  },
+  {
+   "Model": "Random Forest",
+   "Ayar": "max_depth=5, class_weight=balanced",
+   "Val Macro F1": 0.66,
+   "Val Accuracy": 0.796
+  },
+  {
+   "Model": "Random Forest",
+   "Ayar": "max_depth=10, class_weight=balanced",
+   "Val Macro F1": 0.654,
+   "Val Accuracy": 0.806
+  },
+  {
+   "Model": "Random Forest",
+   "Ayar": "max_depth=None, class_weight=balanced",
+   "Val Macro F1": 0.644,
+   "Val Accuracy": 0.796
+  }
+ ],
+ "selected": [
+  {
+   "index": "Logistic Regression",
+   "Seçilen ayar": "C=0.1, class_weight=balanced",
+   "Baseline Val Macro F1": 0.575,
+   "Seçilen Val Macro F1": 0.676
+  },
+  {
+   "index": "SVM (RBF)",
+   "Seçilen ayar": "C=1, class_weight=balanced",
+   "Baseline Val Macro F1": 0.653,
+   "Seçilen Val Macro F1": 0.674
+  },
+  {
+   "index": "Random Forest",
+   "Seçilen ayar": "max_depth=5, class_weight=balanced",
+   "Baseline Val Macro F1": 0.525,
+   "Seçilen Val Macro F1": 0.66
+  }
+ ],
+ "cv": [
+  {
+   "index": "Logistic Regression",
+   "Fold 1": 0.701,
+   "Fold 2": 0.654,
+   "Fold 3": 0.744,
+   "Fold 4": 0.743,
+   "Fold 5": 0.643,
+   "Ort.": 0.697,
+   "Std": 0.043,
+   "Ort. ± std": "0.697 ± 0.043"
+  },
+  {
+   "index": "SVM (RBF)",
+   "Fold 1": 0.723,
+   "Fold 2": 0.619,
+   "Fold 3": 0.705,
+   "Fold 4": 0.64,
+   "Fold 5": 0.62,
+   "Ort.": 0.661,
+   "Std": 0.044,
+   "Ort. ± std": "0.661 ± 0.044"
+  },
+  {
+   "index": "Random Forest",
+   "Fold 1": 0.788,
+   "Fold 2": 0.644,
+   "Fold 3": 0.759,
+   "Fold 4": 0.769,
+   "Fold 5": 0.601,
+   "Ort.": 0.712,
+   "Std": 0.075,
+   "Ort. ± std": "0.712 ± 0.075"
+  }
+ ],
+ "test": [
+  {
+   "index": "Logistic Regression",
+   "Test Accuracy": 0.653,
+   "Macro Precision": 0.559,
+   "Macro Recall": 0.604,
+   "Macro F1": 0.544
+  },
+  {
+   "index": "SVM (RBF)",
+   "Test Accuracy": 0.724,
+   "Macro Precision": 0.579,
+   "Macro Recall": 0.619,
+   "Macro F1": 0.584
+  },
+  {
+   "index": "Random Forest",
+   "Test Accuracy": 0.673,
+   "Macro Precision": 0.567,
+   "Macro Recall": 0.616,
+   "Macro F1": 0.559
+  }
+ ],
+ "mcnemar": {
+  "A": "Logistic Regression",
+  "B": "SVM (RBF)",
+  "a": 62,
+  "b": 2,
+  "c": 9,
+  "d": 25,
+  "p": 0.0654296875
+ },
+ "n_features": 27,
+ "n_after_pre": 40,
+ "wrong_n": 34,
+ "best": "Logistic Regression",
+ "wrong_examples": [
+  {
+   "index": "408",
+   "gerçek": "geçti",
+   "tahmin": "kaldı",
+   "G3": "12",
+   "failures": "0",
+   "absences": "11",
+   "studytime": "2",
+   "higher": "no",
+   "school": "GP",
+   "Medu": "2",
+   "Fedu": "2",
+   "schoolsup": "no"
+  },
+  {
+   "index": "612",
+   "gerçek": "geçti",
+   "tahmin": "kaldı",
+   "G3": "11",
+   "failures": "1",
+   "absences": "4",
+   "studytime": "2",
+   "higher": "yes",
+   "school": "MS",
+   "Medu": "4",
+   "Fedu": "3",
+   "schoolsup": "no"
+  },
+  {
+   "index": "608",
+   "gerçek": "geçti",
+   "tahmin": "kaldı",
+   "G3": "11",
+   "failures": "0",
+   "absences": "2",
+   "studytime": "2",
+   "higher": "yes",
+   "school": "MS",
+   "Medu": "1",
+   "Fedu": "1",
+   "schoolsup": "no"
+  }
+ ]
+}
