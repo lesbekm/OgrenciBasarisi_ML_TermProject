@@ -286,5 +286,327 @@
    "Fedu": "1",
    "schoolsup": "no"
   }
- ]
+ ],
+ "fs_rank": [
+  {
+   "özellik": "school_MS",
+   "Mutual Info": 0.0794,
+   "ANOVA F": 57.1344,
+   "F p-değeri": 0.0
+  },
+  {
+   "özellik": "failures",
+   "Mutual Info": 0.0669,
+   "ANOVA F": 76.6812,
+   "F p-değeri": 0.0
+  },
+  {
+   "özellik": "higher_yes",
+   "Mutual Info": 0.0449,
+   "ANOVA F": 64.9249,
+   "F p-değeri": 0.0
+  },
+  {
+   "özellik": "goout",
+   "Mutual Info": 0.0374,
+   "ANOVA F": 5.1902,
+   "F p-değeri": 0.0232
+  },
+  {
+   "özellik": "schoolsup_yes",
+   "Mutual Info": 0.0289,
+   "ANOVA F": 2.0832,
+   "F p-değeri": 0.1496
+  },
+  {
+   "özellik": "studytime",
+   "Mutual Info": 0.0259,
+   "ANOVA F": 17.7703,
+   "F p-değeri": 0.0
+  },
+  {
+   "özellik": "age",
+   "Mutual Info": 0.0223,
+   "ANOVA F": 8.2215,
+   "F p-değeri": 0.0043
+  },
+  {
+   "özellik": "famrel",
+   "Mutual Info": 0.0209,
+   "ANOVA F": 1.1126,
+   "F p-değeri": 0.2921
+  },
+  {
+   "özellik": "guardian_father",
+   "Mutual Info": 0.0204,
+   "ANOVA F": 9.3346,
+   "F p-değeri": 0.0024
+  },
+  {
+   "özellik": "address_U",
+   "Mutual Info": 0.02,
+   "ANOVA F": 6.8177,
+   "F p-değeri": 0.0093
+  }
+ ],
+ "fs_k": [
+  {
+   "Model": "Logistic Regression",
+   "k (özellik sayısı)": 5,
+   "Val Macro F1": 0.668,
+   "CV Macro F1": 0.692
+  },
+  {
+   "Model": "Logistic Regression",
+   "k (özellik sayısı)": 10,
+   "Val Macro F1": 0.654,
+   "CV Macro F1": 0.715
+  },
+  {
+   "Model": "Logistic Regression",
+   "k (özellik sayısı)": 15,
+   "Val Macro F1": 0.676,
+   "CV Macro F1": 0.697
+  },
+  {
+   "Model": "Logistic Regression",
+   "k (özellik sayısı)": 20,
+   "Val Macro F1": 0.664,
+   "CV Macro F1": 0.711
+  },
+  {
+   "Model": "Logistic Regression",
+   "k (özellik sayısı)": 40,
+   "Val Macro F1": 0.676,
+   "CV Macro F1": 0.697
+  },
+  {
+   "Model": "SVM (RBF)",
+   "k (özellik sayısı)": 5,
+   "Val Macro F1": 0.669,
+   "CV Macro F1": 0.659
+  },
+  {
+   "Model": "SVM (RBF)",
+   "k (özellik sayısı)": 10,
+   "Val Macro F1": 0.686,
+   "CV Macro F1": 0.701
+  },
+  {
+   "Model": "SVM (RBF)",
+   "k (özellik sayısı)": 15,
+   "Val Macro F1": 0.676,
+   "CV Macro F1": 0.69
+  },
+  {
+   "Model": "SVM (RBF)",
+   "k (özellik sayısı)": 20,
+   "Val Macro F1": 0.664,
+   "CV Macro F1": 0.679
+  },
+  {
+   "Model": "SVM (RBF)",
+   "k (özellik sayısı)": 40,
+   "Val Macro F1": 0.674,
+   "CV Macro F1": 0.661
+  },
+  {
+   "Model": "Random Forest",
+   "k (özellik sayısı)": 5,
+   "Val Macro F1": 0.687,
+   "CV Macro F1": 0.653
+  },
+  {
+   "Model": "Random Forest",
+   "k (özellik sayısı)": 10,
+   "Val Macro F1": 0.676,
+   "CV Macro F1": 0.69
+  },
+  {
+   "Model": "Random Forest",
+   "k (özellik sayısı)": 15,
+   "Val Macro F1": 0.683,
+   "CV Macro F1": 0.72
+  },
+  {
+   "Model": "Random Forest",
+   "k (özellik sayısı)": 20,
+   "Val Macro F1": 0.66,
+   "CV Macro F1": 0.719
+  },
+  {
+   "Model": "Random Forest",
+   "k (özellik sayısı)": 40,
+   "Val Macro F1": 0.66,
+   "CV Macro F1": 0.712
+  }
+ ],
+ "fs_emb": [
+  {
+   "Seçici": "L1-Logistic (C=0.1)",
+   "Seçilen özellik": 11,
+   "Model": "Logistic Regression",
+   "Val Macro F1": 0.676,
+   "CV Macro F1": 0.682
+  },
+  {
+   "Seçici": "L1-Logistic (C=0.1)",
+   "Seçilen özellik": 11,
+   "Model": "SVM (RBF)",
+   "Val Macro F1": 0.632,
+   "CV Macro F1": 0.691
+  },
+  {
+   "Seçici": "L1-Logistic (C=0.1)",
+   "Seçilen özellik": 11,
+   "Model": "Random Forest",
+   "Val Macro F1": 0.664,
+   "CV Macro F1": 0.689
+  },
+  {
+   "Seçici": "Random Forest önem (> medyan)",
+   "Seçilen özellik": 20,
+   "Model": "Logistic Regression",
+   "Val Macro F1": 0.674,
+   "CV Macro F1": 0.681
+  },
+  {
+   "Seçici": "Random Forest önem (> medyan)",
+   "Seçilen özellik": 20,
+   "Model": "SVM (RBF)",
+   "Val Macro F1": 0.65,
+   "CV Macro F1": 0.651
+  },
+  {
+   "Seçici": "Random Forest önem (> medyan)",
+   "Seçilen özellik": 20,
+   "Model": "Random Forest",
+   "Val Macro F1": 0.683,
+   "CV Macro F1": 0.701
+  }
+ ],
+ "emb_feats": {
+  "L1-Logistic (C=0.1)": [
+   "Medu",
+   "Fedu",
+   "studytime",
+   "failures",
+   "freetime",
+   "goout",
+   "absences",
+   "school_MS",
+   "guardian_father",
+   "guardian_mother",
+   "higher_yes"
+  ],
+  "Random Forest önem (> medyan)": [
+   "age",
+   "Medu",
+   "Fedu",
+   "traveltime",
+   "studytime",
+   "failures",
+   "famrel",
+   "freetime",
+   "goout",
+   "health",
+   "absences",
+   "school_MS",
+   "sex_M",
+   "address_U",
+   "reason_course",
+   "reason_reputation",
+   "guardian_father",
+   "guardian_mother",
+   "higher_yes",
+   "internet_yes"
+  ]
+ },
+ "fe": [
+  {
+   "Yöntem": "Orijinal (40 özellik)",
+   "Model": "Logistic Regression",
+   "Val Macro F1": 0.676,
+   "CV Macro F1": 0.697
+  },
+  {
+   "Yöntem": "Orijinal (40 özellik)",
+   "Model": "SVM (RBF)",
+   "Val Macro F1": 0.674,
+   "CV Macro F1": 0.661
+  },
+  {
+   "Yöntem": "Orijinal (40 özellik)",
+   "Model": "Random Forest",
+   "Val Macro F1": 0.66,
+   "CV Macro F1": 0.712
+  },
+  {
+   "Yöntem": "PCA – %90 varyans (20 bileşen)",
+   "Model": "Logistic Regression",
+   "Val Macro F1": 0.697,
+   "CV Macro F1": 0.691
+  },
+  {
+   "Yöntem": "PCA – %90 varyans (20 bileşen)",
+   "Model": "SVM (RBF)",
+   "Val Macro F1": 0.66,
+   "CV Macro F1": 0.629
+  },
+  {
+   "Yöntem": "PCA – %90 varyans (20 bileşen)",
+   "Model": "Random Forest",
+   "Val Macro F1": 0.626,
+   "CV Macro F1": 0.719
+  },
+  {
+   "Yöntem": "PCA – %95 varyans (25 bileşen)",
+   "Model": "Logistic Regression",
+   "Val Macro F1": 0.667,
+   "CV Macro F1": 0.692
+  },
+  {
+   "Yöntem": "PCA – %95 varyans (25 bileşen)",
+   "Model": "SVM (RBF)",
+   "Val Macro F1": 0.67,
+   "CV Macro F1": 0.647
+  },
+  {
+   "Yöntem": "PCA – %95 varyans (25 bileşen)",
+   "Model": "Random Forest",
+   "Val Macro F1": 0.644,
+   "CV Macro F1": 0.72
+  },
+  {
+   "Yöntem": "LDA (1 bileşen)",
+   "Model": "Logistic Regression",
+   "Val Macro F1": 0.749,
+   "CV Macro F1": 0.697
+  },
+  {
+   "Yöntem": "LDA (1 bileşen)",
+   "Model": "SVM (RBF)",
+   "Val Macro F1": 0.717,
+   "CV Macro F1": 0.695
+  },
+  {
+   "Yöntem": "LDA (1 bileşen)",
+   "Model": "Random Forest",
+   "Val Macro F1": 0.694,
+   "CV Macro F1": 0.68
+  }
+ ],
+ "pca": {
+  "N80": 14,
+  "N90": 20,
+  "N95": 25,
+  "evr5": [
+   0.138,
+   0.104,
+   0.082,
+   0.071,
+   0.067
+  ],
+  "n_total": 40
+ }
 }

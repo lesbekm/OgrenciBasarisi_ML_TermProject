@@ -3,7 +3,8 @@
 **Grup adı:** OgrenciBasarisi  
 **Konu:** Veriden Karara: Üç Makine Öğrenmesi Modelinin Karşılaştırılması
 **Problem:** Öğrencinin Portekizce dersini geçip geçmeyeceğinin (G3 ≥ 10) tahmini – iki sınıflı sınıflandırma
-**Modeller:** Logistic Regression, SVM (RBF), Random Forest
+**Modeller:** Logistic Regression, SVM (RBF), Random Forest  
+**Özellik seçimi / çıkarımı:** SelectKBest (Mutual Information, ANOVA F), SelectFromModel (L1-Logistic, Random Forest önem), PCA, LDA
 
 ## Grup üyeleri
 | # | Ad Soyad | Öğrenci No |
@@ -22,8 +23,9 @@
 ```
 ML_TermProject.ipynb   Açıklamalı, çalıştırılmış notebook (tüm kod + grafikler + yorumlar)
 Rapor.pdf              Kısa proje raporu
+ML_TermProject.pdf     Notebook'un yazdırılabilir PDF çıktısı
 data/student-por.csv   Veri dosyası
-figures/               Notebook'un ürettiği grafikler
+figures/               Notebook'un ürettiği grafikler (EDA, özellik seçimi, PCA/LDA, Confusion Matrix)
 results.json           Notebook'un ürettiği sonuç tabloları (raporda kullanıldı)
 IsBolumu.md            Grup içi iş bölümü tablosu
 requirements.txt       Kullanılan Python paketleri
